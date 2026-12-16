@@ -4,7 +4,11 @@
       "mcp__Composio__COMPOSIO_MULTI_EXECUTE_TOOL",
       "mcp__Composio__COMPOSIO_REMOTE_WORKBENCH",
       "mcp__Composio__COMPOSIO_SEARCH_TOOLS",
-      "mcp__Composio__COMPOSIO_GET_TOOL_SCHEMAS"
+      "mcp__Composio__COMPOSIO_GET_TOOL_SCHEMAS",
+      "Bash(curl -s -o *)",
+      "Bash(mkdir -p *)",
+      "Bash(python3 baixar_pedido.py *)",
+      "Bash(python baixar_pedido.py *)"
     ]
   }
 }
